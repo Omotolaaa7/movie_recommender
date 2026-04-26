@@ -1,0 +1,508 @@
+user,movie,rating
+1,Back to the Future Part II,5
+1,Deadpool & Wolverine,4
+1,Fight Club,4
+1,Frozen,2
+1,Harry Potter and the Deathly Hallows: Part 2,3
+1,Inception,5
+1,Inside Out 2,3
+1,Interstellar,4
+1,Jaws,4
+1,Oppenheimer,4
+1,Saving Private Ryan,3
+1,Schindler's List,5
+1,Spirited Away,3
+1,Star Wars,4
+1,The Dark Knight Rises,3
+1,The Green Mile,4
+1,The Lion King,3
+1,The Lord of the Rings: The Two Towers,5
+1,The Matrix,4
+1,The Prestige,3
+1,Toy Story 3,2
+1,Whiplash,3
+2,Avatar,3
+2,Back to the Future,4
+2,Back to the Future Part II,3
+2,Barbie,3
+2,Coco,5
+2,Deadpool & Wolverine,3
+2,Inception,4
+2,Inside Out 2,4
+2,Mad Max: Fury Road,2
+2,Oppenheimer,4
+2,Pulp Fiction,4
+2,Saving Private Ryan,3
+2,Schindler's List,4
+2,Star Wars,4
+2,The Dark Knight,5
+2,The Lion King,4
+2,The Lion King (2019),4
+2,The Lord of the Rings: The Fellowship of the Ring,4
+2,The Lord of the Rings: The Return of the King,5
+2,Top Gun: Maverick,3
+2,Toy Story,4
+2,Whiplash,3
+3,Back to the Future Part II,4
+3,Barbie,3
+3,Coco,3
+3,Deadpool & Wolverine,5
+3,Forrest Gump,4
+3,Frozen,4
+3,Frozen 2,3
+3,Inception,3
+3,Interstellar,5
+3,Interstellar,5
+3,Parasite,3
+3,Saving Private Ryan,3
+3,Spirited Away,2
+3,Star Wars: The Force Awakens,5
+3,The Avengers,3
+3,The Dark Knight,4
+3,The Lord of the Rings: The Return of the King,5
+3,The Matrix,4
+3,The Prestige,4
+3,The Shawshank Redemption,5
+3,The Super Mario Bros. Movie,3
+3,Toy Story 3,2
+3,Toy Story 4,3
+4,Avengers: Infinity War,4
+4,Barbie,4
+4,Coco,4
+4,Frozen 2,4
+4,Gladiator,4
+4,Harry Potter and the Deathly Hallows: Part 2,3
+4,Jaws,4
+4,Oppenheimer,4
+4,Spider-Man: No Way Home,3
+4,Spirited Away,5
+4,The Avengers,2
+4,The Dark Knight Rises,3
+4,The Lion King,4
+4,The Lord of the Rings: The Return of the King,4
+4,The Prestige,3
+4,The Shawshank Redemption,3
+4,The Super Mario Bros. Movie,5
+4,Top Gun: Maverick,3
+4,Toy Story,4
+4,Whiplash,3
+5,Avatar: The Way of Water,3
+5,Back to the Future Part II,4
+5,Barbie,4
+5,Dune: Part Two,3
+5,Forrest Gump,4
+5,Frozen 2,3
+5,Interstellar,4
+5,Jurassic Park,4
+5,Mad Max: Fury Road,5
+5,Parasite,3
+5,Pulp Fiction,4
+5,Schindler's List,4
+5,Star Wars: The Force Awakens,4
+5,The Batman,5
+5,The Dark Knight,4
+5,The Lion King,4
+5,The Lord of the Rings: The Return of the King,5
+5,The Prestige,3
+5,The Super Mario Bros. Movie,3
+5,Whiplash,3
+6,Avatar: The Way of Water,3
+6,Avengers: Endgame,3
+6,Back to the Future Part II,3
+6,Barbie,3
+6,Deadpool & Wolverine,3
+6,Dune: Part Two,3
+6,Forrest Gump,2
+6,Frozen 2,4
+6,Harry Potter and the Deathly Hallows: Part 2,3
+6,Mad Max: Fury Road,3
+6,Oppenheimer,4
+6,Saving Private Ryan,4
+6,Spider-Man: No Way Home,4
+6,Star Wars,3
+6,Star Wars: The Force Awakens,3
+6,The Batman,3
+6,The Dark Knight Rises,3
+6,The Lord of the Rings: The Return of the King,5
+6,The Matrix,3
+6,Toy Story 3,4
+7,Avatar,4
+7,Avengers: Infinity War,3
+7,Black Panther,3
+7,Coco,3
+7,Fight Club,3
+7,Gladiator,4
+7,Inception,5
+7,Inside Out 2,3
+7,Jurassic Park,3
+7,Mad Max: Fury Road,3
+7,Schindler's List,4
+7,Spirited Away,3
+7,Star Wars,4
+7,Star Wars: The Force Awakens,4
+7,The Dark Knight,5
+7,The Lion King (2019),2
+7,The Shawshank Redemption,4
+7,The Super Mario Bros. Movie,3
+7,Toy Story 3,3
+7,Toy Story 4,3
+8,Avatar: The Way of Water,3
+8,Back to the Future,3
+8,Coco,4
+8,Deadpool & Wolverine,3
+8,Dune: Part Two,4
+8,Frozen 2,5
+8,Inception,4
+8,Saving Private Ryan,4
+8,Star Wars: The Force Awakens,3
+8,The Avengers,3
+8,The Dark Knight,4
+8,The Green Mile,3
+8,The Lord of the Rings: The Fellowship of the Ring,4
+8,The Lord of the Rings: The Two Towers,3
+8,The Matrix,4
+8,The Shawshank Redemption,3
+8,The Silence of the Lambs,3
+8,The Super Mario Bros. Movie,4
+8,Toy Story,5
+8,Toy Story 3,5
+9,Avatar: The Way of Water,4
+9,Avengers: Endgame,3
+9,Back to the Future Part II,4
+9,Barbie,3
+9,Coco,4
+9,E.T. the Extra-Terrestrial,4
+9,Fight Club,4
+9,Frozen,4
+9,Gladiator,4
+9,Inception,4
+9,Jaws,3
+9,Pulp Fiction,3
+9,Star Wars: The Force Awakens,4
+9,The Dark Knight,4
+9,The Dark Knight Rises,4
+9,The Godfather,5
+9,The Green Mile,3
+9,The Lord of the Rings: The Fellowship of the Ring,3
+9,The Prestige,3
+9,Titanic,5
+10,Coco,4
+10,E.T. the Extra-Terrestrial,3
+10,Forrest Gump,3
+10,Frozen,5
+10,Gladiator,3
+10,Inception,3
+10,Oppenheimer,4
+10,Parasite,3
+10,Pulp Fiction,3
+10,Schindler's List,4
+10,Spider-Man: No Way Home,2
+10,The Dark Knight Rises,3
+10,The Godfather,4
+10,The Green Mile,3
+10,The Lion King,5
+10,The Lord of the Rings: The Two Towers,4
+10,The Matrix,3
+10,The Silence of the Lambs,2
+10,The Super Mario Bros. Movie,5
+10,Whiplash,4
+11,Black Panther,3
+11,Coco,3
+11,Deadpool & Wolverine,4
+11,Dune: Part Two,4
+11,Frozen,3
+11,Frozen 2,2
+11,Gladiator,3
+11,Interstellar,5
+11,Oppenheimer,3
+11,Schindler's List,4
+11,Star Wars,5
+11,Star Wars: The Force Awakens,4
+11,The Avengers,3
+11,The Green Mile,3
+11,The Lion King,3
+11,The Lion King (2019),3
+11,The Shawshank Redemption,4
+11,Titanic,3
+11,Toy Story 3,3
+11,Toy Story 4,3
+12,Avengers: Endgame,4
+12,Barbie,3
+12,Deadpool & Wolverine,5
+12,Dune: Part Two,4
+12,E.T. the Extra-Terrestrial,4
+12,Fight Club,3
+12,Frozen 2,3
+12,Mad Max: Fury Road,4
+12,Spirited Away,3
+12,The Avengers,4
+12,The Batman,4
+12,The Lion King,2
+12,The Lord of the Rings: The Return of the King,4
+12,The Lord of the Rings: The Two Towers,5
+12,The Matrix,4
+12,The Shawshank Redemption,3
+12,The Silence of the Lambs,3
+12,Titanic,4
+12,Top Gun: Maverick,4
+12,Toy Story 3,4
+13,Avengers: Infinity War,3
+13,Barbie,3
+13,Dune: Part Two,4
+13,E.T. the Extra-Terrestrial,5
+13,Forrest Gump,3
+13,Frozen,3
+13,Harry Potter and the Deathly Hallows: Part 2,3
+13,Inception,4
+13,Inside Out 2,3
+13,Jurassic Park,4
+13,Mad Max: Fury Road,3
+13,Oppenheimer,5
+13,The Avengers,4
+13,The Batman,3
+13,The Godfather,4
+13,The Lord of the Rings: The Return of the King,5
+13,The Prestige,4
+13,The Shawshank Redemption,3
+13,The Silence of the Lambs,3
+13,Toy Story,3
+14,Avengers: Infinity War,2
+14,Forrest Gump,4
+14,Frozen,4
+14,Frozen 2,4
+14,Gladiator,4
+14,Harry Potter and the Deathly Hallows: Part 2,4
+14,Inside Out 2,5
+14,Jaws,4
+14,Mad Max: Fury Road,4
+14,Oppenheimer,4
+14,Pulp Fiction,4
+14,Saving Private Ryan,4
+14,Spider-Man: No Way Home,2
+14,The Dark Knight,3
+14,The Lion King (2019),3
+14,The Lord of the Rings: The Two Towers,5
+14,The Shawshank Redemption,4
+14,The Silence of the Lambs,4
+14,The Super Mario Bros. Movie,4
+14,Whiplash,4
+15,Avatar: The Way of Water,4
+15,Avengers: Infinity War,5
+15,Coco,3
+15,E.T. the Extra-Terrestrial,3
+15,Forrest Gump,3
+15,Frozen 2,4
+15,Harry Potter and the Deathly Hallows: Part 2,4
+15,Inside Out 2,3
+15,Jaws,5
+15,Mad Max: Fury Road,5
+15,Pulp Fiction,4
+15,The Dark Knight,5
+15,The Godfather,4
+15,The Green Mile,4
+15,The Lion King,3
+15,The Lion King (2019),3
+15,The Lord of the Rings: The Two Towers,3
+15,The Shawshank Redemption,3
+15,The Super Mario Bros. Movie,2
+15,Toy Story 3,3
+16,Avatar: The Way of Water,3
+16,Avengers: Infinity War,3
+16,Back to the Future Part II,3
+16,Coco,5
+16,Dune: Part Two,2
+16,Forrest Gump,4
+16,Frozen 2,4
+16,Inception,4
+16,Jaws,4
+16,Parasite,3
+16,Saving Private Ryan,3
+16,Spirited Away,5
+16,Star Wars,3
+16,The Dark Knight,4
+16,The Dark Knight Rises,2
+16,The Godfather,4
+16,The Shawshank Redemption,3
+16,The Super Mario Bros. Movie,4
+16,Toy Story 3,5
+16,Whiplash,3
+17,Avengers: Endgame,3
+17,Barbie,3
+17,Frozen 2,3
+17,Gladiator,4
+17,Harry Potter and the Deathly Hallows: Part 2,3
+17,Inception,4
+17,Jurassic Park,4
+17,Parasite,3
+17,The Dark Knight Rises,5
+17,The Green Mile,3
+17,The Lion King,4
+17,The Lion King (2019),3
+17,The Lord of the Rings: The Fellowship of the Ring,4
+17,The Matrix,4
+17,The Prestige,3
+17,The Shawshank Redemption,3
+17,Titanic,3
+17,Top Gun: Maverick,4
+17,Toy Story 3,4
+17,Toy Story 4,3
+18,Avatar,3
+18,Avatar: The Way of Water,2
+18,Back to the Future,3
+18,Back to the Future Part II,3
+18,Barbie,3
+18,Deadpool & Wolverine,4
+18,Frozen 2,4
+18,Inception,4
+18,Interstellar,4
+18,Jaws,4
+18,Parasite,4
+18,Spider-Man: No Way Home,3
+18,Spirited Away,4
+18,The Green Mile,4
+18,The Lion King (2019),3
+18,The Shawshank Redemption,4
+18,The Silence of the Lambs,3
+18,Toy Story,4
+18,Toy Story 4,4
+18,Whiplash,3
+19,Avatar,4
+19,Avengers: Endgame,4
+19,Coco,2
+19,Fight Club,3
+19,Forrest Gump,2
+19,Frozen 2,4
+19,Gladiator,4
+19,Interstellar,5
+19,Jurassic Park,3
+19,Parasite,4
+19,Pulp Fiction,4
+19,Schindler's List,4
+19,Star Wars: The Force Awakens,4
+19,The Avengers,5
+19,The Lion King,3
+19,The Lord of the Rings: The Fellowship of the Ring,4
+19,The Silence of the Lambs,4
+19,Titanic,4
+19,Top Gun: Maverick,3
+19,Toy Story,4
+20,Black Panther,2
+20,Coco,5
+20,Deadpool & Wolverine,3
+20,Dune: Part Two,4
+20,E.T. the Extra-Terrestrial,4
+20,Gladiator,2
+20,Harry Potter and the Deathly Hallows: Part 2,2
+20,Oppenheimer,3
+20,Star Wars,3
+20,Star Wars: The Force Awakens,3
+20,The Dark Knight,3
+20,The Lion King,5
+20,The Lion King (2019),5
+20,The Lord of the Rings: The Two Towers,3
+20,The Shawshank Redemption,3
+20,The Silence of the Lambs,3
+20,Titanic,3
+20,Toy Story,4
+20,Toy Story 4,5
+20,Whiplash,4
+21,Avatar: The Way of Water,4
+21,Avengers: Endgame,4
+21,Black Panther,3
+21,Coco,3
+21,Deadpool & Wolverine,3
+21,Forrest Gump,3
+21,Harry Potter and the Deathly Hallows: Part 2,3
+21,Inside Out 2,3
+21,Pulp Fiction,3
+21,Spider-Man: No Way Home,3
+21,The Avengers,4
+21,The Dark Knight,4
+21,The Dark Knight Rises,3
+21,The Godfather,5
+21,The Lion King,4
+21,The Silence of the Lambs,2
+21,The Super Mario Bros. Movie,3
+21,Toy Story 3,4
+21,Toy Story 4,3
+21,Whiplash,3
+22,Avatar: The Way of Water,3
+22,Avengers: Endgame,3
+22,Barbie,3
+22,Black Panther,3
+22,Deadpool & Wolverine,2
+22,Dune: Part Two,2
+22,Forrest Gump,3
+22,Frozen,4
+22,Inception,4
+22,Star Wars,3
+22,Star Wars: The Force Awakens,3
+22,The Avengers,3
+22,The Batman,4
+22,The Dark Knight Rises,3
+22,The Lion King,5
+22,The Lion King (2019),3
+22,The Lord of the Rings: The Return of the King,4
+22,The Prestige,4
+22,Toy Story,4
+22,Toy Story 3,4
+23,Avatar,5
+23,Avatar: The Way of Water,4
+23,Avengers: Endgame,3
+23,Back to the Future,4
+23,Back to the Future Part II,4
+23,Frozen,2
+23,Gladiator,4
+23,Inside Out 2,3
+23,Interstellar,5
+23,Mad Max: Fury Road,4
+23,Parasite,4
+23,Pulp Fiction,3
+23,The Avengers,4
+23,The Batman,4
+23,The Dark Knight,4
+23,The Godfather,4
+23,The Lion King,2
+23,The Lord of the Rings: The Fellowship of the Ring,3
+23,The Prestige,3
+23,Top Gun: Maverick,3
+24,Avatar,3
+24,Back to the Future Part II,3
+24,Deadpool & Wolverine,4
+24,Fight Club,3
+24,Frozen,4
+24,Harry Potter and the Deathly Hallows: Part 2,3
+24,Interstellar,4
+24,Jurassic Park,4
+24,Pulp Fiction,4
+24,Star Wars,3
+24,The Batman,3
+24,The Lion King,3
+24,The Lion King (2019),3
+24,The Lord of the Rings: The Return of the King,4
+24,The Prestige,4
+24,The Shawshank Redemption,4
+24,The Silence of the Lambs,4
+24,The Super Mario Bros. Movie,3
+24,Titanic,4
+24,Toy Story,3
+25,Avatar,4
+25,Avatar: The Way of Water,5
+25,Avengers: Endgame,4
+25,Avengers: Infinity War,4
+25,Back to the Future,5
+25,Fight Club,3
+25,Interstellar,5
+25,Mad Max: Fury Road,4
+25,Parasite,3
+25,Pulp Fiction,3
+25,Saving Private Ryan,3
+25,Spider-Man: No Way Home,4
+25,Star Wars,5
+25,The Lion King,3
+25,The Lord of the Rings: The Fellowship of the Ring,3
+25,The Lord of the Rings: The Return of the King,5
+25,The Matrix,4
+25,The Super Mario Bros. Movie,3
+25,Toy Story,3
+25,Toy Story 4,2
